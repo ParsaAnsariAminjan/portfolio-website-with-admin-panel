@@ -14,7 +14,7 @@
     {
       "binding": "PORTFOLIO",
       // Replace with your KV namespace ID (see DEPLOY.md, step 3)
-      "id": "Portfolio"
+      "id": "e1e64b94b7814c45b529e103b7e3296d"
     }
   ],
   "observability": { "enabled": true }
