@@ -561,11 +561,11 @@
   // Fixed credit for the creator of this template. Intentionally NOT part of the content/admin,
   // so it always appears in the footer. Please keep it if you use this project (see LICENSE / NOTICE).
   const AUTHOR = {
-    name: 'Satendra Goswami',
+    name: 'Parsa Ansari',
     links: [
-      { label: 'GitHub', icon: 'github', url: 'https://github.com/satendragoswamii' },
-      { label: 'LinkedIn', icon: 'linkedin', url: 'https://www.linkedin.com/in/satendragoswami/' },
-      { label: 'WhatsApp', icon: 'whatsapp', url: 'https://wa.me/919074534985' },
+      { label: 'GitHub', icon: 'github', url: 'https://github.com/ParsaAnsariAminjan' },
+      { label: 'LinkedIn', icon: 'linkedin', url: 'https://www.linkedin.com/in/ParsaAnsariAminjan' },
+      { label: 'WhatsApp', icon: 'whatsapp', url: 'https://wa.me/9910730325' },
     ],
   };
   function creditHTML() {
