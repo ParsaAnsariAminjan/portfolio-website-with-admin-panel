@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // Your Worker's name (must match the name in the Cloudflare dashboard if you deploy from GitHub)
-  "name": "my-portfolio",
+  "name": "portfolio-website-with-admin-panel",
   "main": "src/worker.js",
   "compatibility_date": "2025-09-01",
   "assets": {
